@@ -1,0 +1,381 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Brasa &amp; Crumb</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d646780a461b4055===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#93000B',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#B91C1C',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#855300',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#FEA619',
+        'on-secondary-container': '#2A1700',
+        'tertiary': '#00497F',
+        'on-tertiary': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+        'background': '#FEF9F2',
+        'on-background': '#1D1C18',
+        'surface': '#FEF9F2',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#F8F3EC',
+        'surface-container': '#F2EDE6',
+        'surface-container-high': '#ECE7E1',
+        'surface-container-highest': '#E6E2DB',
+        'on-surface': '#1D1C18',
+        'on-surface-variant': '#5B403D',
+        'outline': '#1D1C18',
+        'outline-variant': '#C7A39E',
+        'inverse-surface': '#1D1C18',
+        'inverse-on-surface': '#FEF9F2',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '68px', letterSpacing: '-1.5px', fontWeight: '900' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '900' }],
+        'display-md': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-md-mobile': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&amp;family=Poppins:wght@400;600;700&amp;family=Source+Code+Pro:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared Top Site Navigation -->
+  <header class="sticky top-0 z-30 bg-surface border-b-2 border-outline">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+      <a href="../food-ad-home/FoodAdvertisement.html" class="flex items-center gap-gutter-sm group">
+        <span class="inline-flex items-center justify-center w-10 h-10 bg-primary text-on-primary border-2 border-outline rounded-sm">
+          <span class="material-symbols-outlined" aria-hidden="true">local_fire_department</span>
+        </span>
+        <span class="font-headline text-title-lg md:text-headline-md text-on-surface tracking-tight" data-design-text-token="headline-md">Brasa &amp; Crumb</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+        <a href="../food-ad-home/FoodAdvertisement.html" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Showcase</a>
+        <a href="../food-ad-home/FoodAdvertisement.html#tasting-trio" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Signature Menu</a>
+        <a href="../food-ad-home/FoodAdvertisement.html#our-craft" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Our Craft</a>
+        <a href="ContactUs.html" class="font-label text-label-lg text-primary border-b-2 border-primary pb-gutter-xs" data-design-text-token="label-lg">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-md shrink-0">
+        <!-- COMPONENT: button-primary -->
+        <a href="../food-ad-home/FoodAdvertisement.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" style="box-shadow: 4px 4px 0 #1D1C18;" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md md:px-gutter-lg py-gutter-sm bg-primary text-on-primary border-2 border-outline rounded-sm hover:bg-primary-container hover:-translate-x-0.5 hover:-translate-y-0.5 transition-transform duration-state-change ease-state-change shrink-0">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Back to Menu</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+
+    <!-- Editorial Contact Header -->
+    <section class="border-b-2 border-outline bg-surface-container-low">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl md:py-section flex flex-col gap-gutter-md">
+        <div class="inline-flex items-center gap-gutter-sm self-start px-gutter-md py-gutter-xs bg-secondary-container text-on-secondary-container border-2 border-outline rounded-full">
+          <span class="material-symbols-outlined text-label-lg" aria-hidden="true">call</span>
+          <span class="font-mono text-mono-sm uppercase" data-design-text-token="mono-sm">Direct Kitchen Desk</span>
+        </div>
+        <h1 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">Pull Up a Chair. Let&#39;s Talk Food.</h1>
+        <p class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+          Order takeout, book our wood-fired grill for your next event, or ask about daily specials. Reach us directly by phone, email, or the inquiry form below.
+        </p>
+      </div>
+    </section>
+
+    <!-- Main Contact Grid -->
+    <section class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+      <!-- Left Column: Direct Contact Cards -->
+      <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+
+        <!-- Phone Card -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" style="box-shadow: 6px 6px 0 #1D1C18;" class="flex flex-col justify-between gap-gutter-md p-gutter-lg bg-surface-container-lowest border-2 border-outline rounded-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">Call or Text</span>
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Kitchen Hotline</h2>
+            </div>
+            <span class="inline-flex items-center justify-center w-10 h-10 bg-secondary-container text-on-secondary-container border-2 border-outline rounded-sm">
+              <span class="material-symbols-outlined" aria-hidden="true">phone_in_talk</span>
+            </span>
+          </header>
+
+          <div>
+            <a href="tel:57372376333" class="font-mono text-headline-md text-on-surface tabular-nums hover:text-primary transition-colors duration-state-change" data-design-text-token="headline-md">57372376333</a>
+            <p class="font-body text-body-md text-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">Answered daily from 11:00 AM to 10:00 PM for quick pickup orders.</p>
+          </div>
+
+          <footer class="pt-gutter-xs flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" onclick="copyText(&#39;57372376333&#39;, this)" style="box-shadow: 3px 3px 0 #1D1C18;" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm bg-surface-container-low text-on-surface border-2 border-outline rounded-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Copy Number</span>
+            </button>
+            <a href="tel:57372376333" style="box-shadow: 3px 3px 0 #1D1C18;" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm bg-primary text-on-primary border-2 border-outline rounded-sm hover:bg-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Call Now</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Email Card -->
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" style="box-shadow: 6px 6px 0 #1D1C18;" class="flex flex-col justify-between gap-gutter-md p-gutter-lg bg-surface-container-lowest border-2 border-outline rounded-sm">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">Email &amp; Catering</span>
+              <h2 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">Events &amp; Press</h2>
+            </div>
+            <span class="inline-flex items-center justify-center w-10 h-10 bg-secondary-container text-on-secondary-container border-2 border-outline rounded-sm">
+              <span class="material-symbols-outlined" aria-hidden="true">mail</span>
+            </span>
+          </header>
+
+          <div>
+            <a href="mailto:dwnjwnc@gmail.com" class="font-mono text-title-lg text-on-surface hover:text-primary transition-colors duration-state-change break-all" data-design-text-token="title-lg">dwnjwnc@gmail.com</a>
+            <p class="font-body text-body-md text-on-surface-variant mt-gutter-xs" data-design-text-token="body-md">For private catering quotes, food truck pop-ups, and wholesale sauces.</p>
+          </div>
+
+          <footer class="pt-gutter-xs flex flex-wrap items-center gap-gutter-sm">
+            <button type="button" onclick="copyText(&#39;dwnjwnc@gmail.com&#39;, this)" style="box-shadow: 3px 3px 0 #1D1C18;" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm bg-surface-container-low text-on-surface border-2 border-outline rounded-sm hover:bg-secondary-container hover:text-on-secondary-container transition-colors duration-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">content_copy</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Copy Email</span>
+            </button>
+            <a href="mailto:dwnjwnc@gmail.com" style="box-shadow: 3px 3px 0 #1D1C18;" class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm bg-primary text-on-primary border-2 border-outline rounded-sm hover:bg-primary-container transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Write Email</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Hours Card -->
+        <div class="p-gutter-lg bg-surface-container border-2 border-outline rounded-sm flex flex-col gap-gutter-sm">
+          <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">Kitchen Hours</span>
+          <div class="flex justify-between font-body text-body-md text-on-surface border-b border-outline-variant pb-gutter-xs">
+            <span data-design-text-token="body-md">Tue – Thu</span>
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">11:30 AM – 9:30 PM</span>
+          </div>
+          <div class="flex justify-between font-body text-body-md text-on-surface border-b border-outline-variant pb-gutter-xs">
+            <span data-design-text-token="body-md">Fri – Sun</span>
+            <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">11:00 AM – 11:00 PM</span>
+          </div>
+          <div class="flex justify-between font-body text-body-md text-on-surface-variant">
+            <span data-design-text-token="body-md">Monday</span>
+            <span class="font-mono text-mono-sm" data-design-text-token="mono-sm">Closed (Prep Day)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Interactive Frontend Inquiry Form -->
+      <div class="lg:col-span-7 bg-surface-container-lowest border-2 border-outline rounded-sm p-gutter-xl" style="box-shadow: 8px 8px 0 #1D1C18;">
+        <div class="flex flex-col gap-gutter-xs border-b-2 border-outline pb-gutter-lg mb-gutter-lg">
+          <span class="font-mono text-mono-sm text-primary uppercase" data-design-text-token="mono-sm">Send a Note</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">Catering &amp; Order Inquiry</h2>
+        </div>
+
+        <form id="contactForm" class="flex flex-col gap-gutter-lg" novalidate>
+          <!-- Inquiry Topic Pills -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">What can we fire up for you?</span>
+            <div class="flex flex-wrap gap-gutter-sm" role="radiogroup" aria-label="Inquiry topic">
+              <button type="button" data-topic="Takeout Order" class="topic-pill px-gutter-md py-gutter-xs bg-secondary-container text-on-secondary-container border-2 border-outline rounded-full font-label text-label-lg cursor-pointer">Takeout Order</button>
+              <button type="button" data-topic="Private Catering" class="topic-pill px-gutter-md py-gutter-xs bg-surface-container-low text-on-surface border-2 border-outline rounded-full font-label text-label-lg cursor-pointer">Private Catering</button>
+              <button type="button" data-topic="Pop-Up Booking" class="topic-pill px-gutter-md py-gutter-xs bg-surface-container-low text-on-surface border-2 border-outline rounded-full font-label text-label-lg cursor-pointer">Pop-Up Booking</button>
+              <button type="button" data-topic="General Question" class="topic-pill px-gutter-md py-gutter-xs bg-surface-container-low text-on-surface border-2 border-outline rounded-full font-label text-label-lg cursor-pointer">General Question</button>
+            </div>
+            <input type="hidden" id="selectedTopic" value="Takeout Order">
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <!-- COMPONENT: input-field-text -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Your Name</span>
+              <input id="visitorName" type="text" required placeholder="Elena Morales" class="w-full px-gutter-md py-gutter-sm bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant border-2 border-outline rounded-sm font-body text-body-md focus:border-primary focus:ring-2 focus:ring-primary focus:outline-none">
+            </label>
+
+            <!-- COMPONENT: input-field-icon -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Your Email</span>
+              <div class="relative flex items-center">
+                <span class="material-symbols-outlined absolute left-gutter-md text-on-surface-variant pointer-events-none" aria-hidden="true">mail</span>
+                <input id="visitorEmail" type="email" required placeholder="elena@domain.com" inputmode="email" class="w-full pl-11 pr-gutter-md py-gutter-sm bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant border-2 border-outline rounded-sm font-body text-body-md focus:border-primary focus:ring-2 focus:ring-primary focus:outline-none">
+              </div>
+            </label>
+          </div>
+
+          <!-- COMPONENT: input-field-tel -->
+          <label data-component-id="input-field-tel" data-component-type="input-field" data-component-variant="tel" class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Phone Number (Optional)</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-gutter-md text-on-surface-variant pointer-events-none" aria-hidden="true">call</span>
+              <input id="visitorPhone" type="tel" placeholder="57372376333" inputmode="tel" class="w-full pl-11 pr-gutter-md py-gutter-sm bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant border-2 border-outline rounded-sm font-body text-body-md focus:border-primary focus:ring-2 focus:ring-primary focus:outline-none">
+            </div>
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-on-surface" data-design-text-token="label-lg">Message or Order Details</span>
+            <textarea id="visitorMessage" rows="4" required placeholder="Tell us what dishes you&#39;re craving, your event date, or guest count..." class="w-full px-gutter-md py-gutter-sm bg-surface-container-lowest text-on-surface placeholder:text-on-surface-variant border-2 border-outline rounded-sm font-body text-body-md focus:border-primary focus:ring-2 focus:ring-primary focus:outline-none"></textarea>
+          </label>
+
+          <div id="formFeedback" hidden class="p-gutter-md bg-secondary-container text-on-secondary-container border-2 border-outline rounded-sm flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+            <span id="formFeedbackText" class="font-body text-body-md" data-design-text-token="body-md"></span>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-xs">
+            <span class="font-body text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Direct dispatch to dwnjwnc@gmail.com</span>
+            <!-- COMPONENT: button-with-icon -->
+            <button type="submit" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" style="box-shadow: 4px 4px 0 #1D1C18;" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md bg-primary text-on-primary border-2 border-outline rounded-sm hover:bg-primary-container hover:-translate-x-0.5 hover:-translate-y-0.5 active:translate-x-0.5 active:translate-y-0.5 transition-transform duration-state-change ease-state-change cursor-pointer">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">send</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Send Message</span>
+            </button>
+          </div>
+        </form>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-inverse-surface text-inverse-on-surface border-t-2 border-outline">
+    <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl grid grid-cols-1 md:grid-cols-3 gap-gutter-xl items-start">
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-headline text-headline-md text-inverse-on-surface" data-design-text-token="headline-md">Brasa &amp; Crumb</span>
+        <p class="font-body text-body-md text-surface-container-highest" data-design-text-token="body-md">
+          Wood-fired street kitchen serving smash burgers, charred sourdough, and house chili glazes.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-mono text-mono-sm text-secondary-container uppercase" data-design-text-token="mono-sm">Pages</span>
+        <a href="../food-ad-home/FoodAdvertisement.html" class="font-label text-label-lg text-inverse-on-surface hover:text-secondary-container" data-design-text-token="label-lg">Showcase</a>
+        <a href="ContactUs.html" class="font-label text-label-lg text-inverse-on-surface hover:text-secondary-container" data-design-text-token="label-lg">Contact Us</a>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-mono text-mono-sm text-secondary-container uppercase" data-design-text-token="mono-sm">Direct Contact</span>
+        <a href="tel:57372376333" class="font-mono text-mono-md text-inverse-on-surface tabular-nums hover:text-secondary-container" data-design-text-token="mono-md">57372376333</a>
+        <a href="mailto:dwnjwnc@gmail.com" class="font-mono text-mono-sm text-inverse-on-surface hover:text-secondary-container" data-design-text-token="mono-sm">dwnjwnc@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function copyText(value, btn) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(value).catch(function () {});
+      }
+      var label = btn.querySelector('[data-design-text-token="label-lg"]');
+      if (label) {
+        var original = label.textContent;
+        label.textContent = 'Copied!';
+        setTimeout(function () { label.textContent = original; }, 1600);
+      }
+    }
+
+    document.querySelectorAll('.topic-pill').forEach(function (pill) {
+      pill.addEventListener('click', function () {
+        document.querySelectorAll('.topic-pill').forEach(function (p) {
+          p.classList.remove('bg-secondary-container', 'text-on-secondary-container');
+          p.classList.add('bg-surface-container-low', 'text-on-surface');
+        });
+        pill.classList.remove('bg-surface-container-low', 'text-on-surface');
+        pill.classList.add('bg-secondary-container', 'text-on-secondary-container');
+        document.getElementById('selectedTopic').value = pill.getAttribute('data-topic');
+      });
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = document.getElementById('visitorName').value.trim();
+      var email = document.getElementById('visitorEmail').value.trim();
+      var message = document.getElementById('visitorMessage').value.trim();
+      var topic = document.getElementById('selectedTopic').value;
+      var feedback = document.getElementById('formFeedback');
+      var feedbackText = document.getElementById('formFeedbackText');
+
+      if (!name || !email || !message) {
+        feedback.hidden = false;
+        feedback.classList.remove('bg-secondary-container', 'text-on-secondary-container');
+        feedback.classList.add('bg-error-container', 'text-on-error-container');
+        feedbackText.textContent = 'Please fill in your name, email, and message before sending.';
+        return;
+      }
+
+      feedback.hidden = false;
+      feedback.classList.remove('bg-error-container', 'text-on-error-container');
+      feedback.classList.add('bg-secondary-container', 'text-on-secondary-container');
+      feedbackText.textContent = 'Thanks, ' + name + '! Your ' + topic + ' note is ready for dwnjwnc@gmail.com — or call us anytime at 57372376333.';
+      this.reset();
+    });
+  </script>
+
+
+
+</body></html>
